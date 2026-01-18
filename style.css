@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', Heed ,sareen,gamadi sans-serif;
+    background-color: #f9f9f9; /* Un gris très clair pour le fond */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* En-tête */
+header {
+    background-color: #2c3e50; /* Bleu foncé élégant */
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Section Menu */
+#menu {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    border-bottom: 2px solid #e74c3c; /* Ligne rouge sous le titre */
+    padding-bottom: 10px;
+}
+
+/* Suppression des points de la liste */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Style des plats (les cartes) */
+li {
+    background: white;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px; /* Coins arrondis */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Ombre légère pour donner du relief */
+    transition: transform 0.8s; /* Petit effet au survol */
+}
+
+li:hover {
+    transform: scale(1.02); /* Le plat s'agrandit légèrement quand on passe la souris */
+}
+
+li strong {
+    color: #e74c3c; /* Nom du plat en rouge */
+    font-size: 1.2rem;
+}
+
+/* Infos de contact en bas */
+footer {
+    text-align: center;
+    background: #eee;
+    padding: 20px;
+    margin-top: 40px;
+    h1, h2 {
+    font-family: 'Playfair Display', serif; /* Une police élégante pour les titres */
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Une police moderne et lisible pour le texte */
+}
+
+.hero {
+    /* Remplace 'background.jpg' par le nom exact de ton image */
+    background-image:  url('images/resto.jpg');
+    
+    /* Centre l'image et l'adapte à la taille de l'écran */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Optionnel : crée un effet parallaxe au défilement */
+    
+    /* Hauteur du header */
+    height: 100vh; /* Utilise 100% de la hauteur de l'écran */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+}
